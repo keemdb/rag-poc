@@ -1,0 +1,8 @@
+anthropic
+sentence-transformers
+sqlite-vec
+python-dotenv
+pypdf
+beautifulsoup4
+requests
+streamlit
